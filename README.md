@@ -28,8 +28,6 @@
 | [**Backtest-autoresearch**](https://github.com/nsuderman/Backtest-autoresearch) | Autonomous LLM-driven trading strategy optimization loop backtested against 10+ years of historical market data | `Python` `LLM` `Backtesting` |
 | [**coinbase-nexus**](https://github.com/nsuderman/coinbase-nexus) | Autonomous Coinbase Spot & Derivatives AI Trading Terminal powered by FastAPI, React, and local LLM inference | `Python` `FastAPI` `React` |
 | [**PatterHunter**](https://github.com/nsuderman/PatterHunter) | GPU-optimized motif and STOMP time-series pattern recognition | `Python` `PyTorch` `CUDA` |
-| [**Quantara-API**](https://github.com/nsuderman/Quantara-API) | Quantitative equity analytics and market data backend API | `Python` `FastAPI` |
-| [**StockLoader**](https://github.com/nsuderman/StockLoader) | Historical market data ingestion pipeline for Yahoo Finance | `Python` |
 
 #### Connect
 * **LinkedIn:** [linkedin.com/in/nathansuderman](https://www.linkedin.com/in/nathansuderman)
